@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Japanese Myanmar Live Translator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<main class="app">
+
+  <header>
+    <div class="logo">日 ↔ မြန်</div>
+    <h1>Live Translator</h1>
+    <p>Japanese · Myanmar</p>
+    <span class="version">VERSION 1.0</span>
+  </header>
+
+  <section class="languages">
+
+    <button id="myanmarBtn"
+            class="language active">
+      <span>🇲🇲</span>
+      Myanmar
+    </button>
+
+    <button id="swapBtn"
+            class="swap"
+            aria-label="Switch languages">
+      ⇄
+    </button>
+
+    <button id="japaneseBtn"
+            class="language">
+      <span>🇯🇵</span>
+      Japanese
+    </button>
+
+  </section>
+
+  <section class="live-panel">
+
+    <div id="status" role="status">
+      ⚪ Ready to translate
+    </div>
+
+    <button id="micBtn" class="mic"
+            aria-label="Start listening">
+      🎙️
+    </button>
+
+    <h2 id="liveText">Start Listening</h2>
+
+    <p id="direction">
+      Myanmar → Japanese
+    </p>
+
+    <div class="controls">
+      <button id="startBtn" class="start">
+        ▶ START
+      </button>
+
+      <button id="stopBtn" class="stop">
+        ■ STOP
+      </button>
+    </div>
+
+    <label class="auto-voice">
+      <input type="checkbox"
+             id="autoSpeak" checked>
+      Automatic voice playback
+    </label>
+
+  </section>
+
+  <section class="card">
+
+    <div class="card-title">
+      <h3 id="sourceLabel">🇲🇲 Myanmar</h3>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <textarea id="inputText"
+      placeholder="ပြောလိုသော စာသားကို ရေးပါ...">
+    </textarea>
+
+    <button id="translateBtn"
+            class="translate">
+      Translate Now
+    </button>
+
+  </section>
+
+  <section class="card result-card">
+
+    <div class="card-title">
+      <h3 id="targetLabel">🇯🇵 Japanese</h3>
+      <span>TRANSLATION</span>
+    </div>
+
+    <div id="outputText"
+         class="output"
+         aria-live="polite">
+      ဘာသာပြန်စာသားကို ဤနေရာတွင် ပြပါမည်။
+    </div>
+
+    <div class="actions">
+
+      <button id="speakBtn">
+        🔊 Play Voice
+      </button>
+
+      <button id="copyBtn">
+        📋 Copy
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="card">
+
+    <div class="card-title">
+      <h3>Conversation History</h3>
+      <button id="clearHistory">
+        Delete
+      </button>
+    </div>
+
+    <div id="history">
+      No conversations yet.
+    </div>
+
+  </section>
+
+  <footer>
+    Japanese Myanmar Live Translator
+    <br>
+    Internet connection required
+  </footer>
+
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>
+
+
